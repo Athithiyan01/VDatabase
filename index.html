@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Database CRUD Operations</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <ul>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+        <li></li>
+    </ul>
+    <div class="container">
+        <h1>📊 User Database - CRUD Operations</h1>
+        
+        <div class="form-section">
+            <h2 id="formTitle">➕ Add New User</h2>
+            <form id="userForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Full Name" required>
+                    <input type="email" id="email" placeholder="Email Address" required>
+                    <input type="text" id="role" placeholder="Role (e.g., Admin, User)" required>
+                    <input type="text" id="department" placeholder="Department" required>
+                </div>
+                <div class="btn-group">
+                    <button type="submit" class="btn-success" id="submitBtn">Add User</button>
+                    <button type="button" class="btn-warning" onclick="cancelEdit()" id="cancelBtn" style="display:none;">Cancel</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="search-section">
+            <h2>🔍 Search Users</h2>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search by name, ID, email, role, or department..." onkeyup="handleSearch()">
+                <button class="btn-info" onclick="searchUsers()">Search</button>
+                <button class="btn-primary" onclick="clearSearch()">Clear</button>
+            </div>
+        </div>
+
+        <div id="status"></div>
+
+        <div class="btn-group" style="margin-bottom: 20px;">
+            <button class="btn-primary" onclick="fetchUsers()">🔄 Refresh Users</button>
+            <button class="btn-danger" onclick="clearAllUsers()">🗑️ Clear All</button>
+        </div>
+
+        <div id="userList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
